@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Services | Elijah Kyai — Security Researcher & Full-Stack Engineer</title>
+  <meta name="description" content="Application security, Python/FastAPI backends, Next.js frontends, OSINT, LLM security, and bug bounty research by Elijah Kyai.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <nav class="main-nav" aria-label="Main navigation">
+    <div class="container">
+      <a class="logo" href="index.html">E<span>lijah</span> Kyai</a>
+
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="index.html#about">About</a></li>
+        <li><a class="active" href="services.html">Services</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+      </ul>
+
+      <a class="btn btn-primary btn-nav" href="mailto:elijahkyai100@gmail.com?subject=Hiring%20Inquiry">Hire Me</a>
+    </div>
+  </nav>
+
+  <!-- Page header -->
+  <header class="page-header reveal">
+    <span class="badge"><i class="fa-solid fa-briefcase"></i> Services &amp; Focus Areas</span>
+    <h1>What I help with</h1>
+    <p>I work across the stack with a security-first mindset — from secure API design to offensive research.</p>
+  </header>
+
+  <section class="section">
+    <div class="container">
+      <div class="services-grid reveal">
+        <div class="service-card">
+          <div class="icon"><i class="fa-solid fa-shield-halved"></i></div>
+          <h3>Application Security</h3>
+          <p>Web application vulnerability research and remediation — IDOR, XSS, broken access control, and secure access validation grounded in OWASP principles.</p>
+          <div class="service-meta">
+            <span>OWASP Top 10</span>
+            <span>Web pentest</span>
+            <span>Remediation</span>
+          </div>
+        </div>
+
+        <div class="service-card">
+          <div class="icon"><i class="fa-brands fa-python"></i></div>
+          <h3>Python / FastAPI Backends</h3>
+          <p>Secure, scalable APIs and async services — built with mathematical rigor, documented trade-offs, and hardened authentication.</p>
+          <div class="service-meta">
+            <span>FastAPI</span>
+            <span>Python</span>
+            <span>Async services</span>
+          </div>
+        </div>
+
+        <div class="service-card">
+          <div class="icon"><i class="fa-brands fa-js"></i></div>
+          <h3>Next.js Frontends</h3>
+          <p>Responsive, performant user interfaces that turn raw data into working systems people can trust.</p>
+          <div class="service-meta">
+            <span>Next.js</span>
+            <span>React</span>
+            <span>UI/UX</span>
+          </div>
+        </div>
+
+        <div class="service-card">
+          <div class="icon"><i class="fa-solid fa-magnifying-glass"></i></div>
+          <h3>OSINT &amp; Applied Math</h3>
+          <p>Intelligence from raw data, computational modeling, and structured analysis from an applied mathematics foundation.</p>
+          <div class="service-meta">
+            <span>OSINT</span>
+            <span>Computational Math</span>
+            <span>Data analysis</span>
+          </div>
+        </div>
+
+        <div class="service-card">
+          <div class="icon"><i class="fa-solid fa-robot"></i></div>
+          <h3>LLM Security</h3>
+          <p>Prompt-injection research, RLHF/SFT evaluation, and red-teaming AI systems through Arkx.Ninja labs and live streams.</p>
+          <div class="service-meta">
+            <span>Prompt Injection</span>
+            <span>AI red-teaming</span>
+            <span>RLHF / SFT</span>
+          </div>
+        </div>
+
+        <div class="service-card">
+          <div class="icon"><i class="fa-solid fa-bug"></i></div>
+          <h3>Bug Bounty Research</h3>
+          <p>Valid triaged disclosures on HackerOne, Bugcrowd, and Intigriti — breaking systems to prove they hold up.</p>
+          <div class="service-meta">
+            <span>HackerOne</span>
+            <span>Bugcrowd</span>
+            <span>Intigriti</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="cta-section reveal" style="margin-top: 56px;">
+        <h2>Ready to work together?</h2>
+        <p>Open to freelance, contract, or full-time roles in web development, cybersecurity, and secure software design.</p>
+        <a class="btn btn-primary" href="mailto:elijahkyai100@gmail.com?subject=Hiring%20Inquiry">Hire Me <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>&copy; <span id="year"></span> Elijah Kyai. Built for security-first engineering.</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1 });
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+  </script>
+</body>
+</html>
