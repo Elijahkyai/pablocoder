@@ -343,13 +343,25 @@ img {
   color: var(--muted);
 }
 
+.about-image {
+  width: 100%;
+  max-width: 340px;
+  height: 340px;
+  margin: 0 auto;
+  position: relative;
+  overflow: hidden;
+  border-radius: 50%;
+  border: 2px solid var(--border);
+  box-shadow: var(--shadow);
+}
+
 .about-image img {
   width: 100%;
-  max-width: 360px;
-  border-radius: var(--radius);
-  border: 1px solid var(--border);
-  box-shadow: var(--shadow);
-  margin: 0 auto;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+  border: none;
+  display: block;
 }
 
 /* -------------------------------------------------
